@@ -1,0 +1,15 @@
+:root{
+    --bg:#0b0f14;
+    --surface:#121821;
+    --muted:#202938;
+    --text:#dfe7f5;
+    --text-muted:#9fb1cc;
+    --brand:#5aa1ff;
+    --ok:#75d97b;
+    --warn:#ffcc66;
+    --danger:#ff6b6b;
+    --border:rgba(255,255,255,.08);
+    --radius:14px;
+    --shadow:0 6px 24px rgba(0,0,0,.3);
+    --focus:0 0 0 3px rgba(90,161,255,.35);
+}

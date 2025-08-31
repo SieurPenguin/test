@@ -1,0 +1,53 @@
+.app-header {
+    position: sticky;
+    top: 0;
+    background: rgba(18, 24, 33, .85);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    z-index: 10
+}
+
+.app-header__row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    height: 64px
+}
+
+.logo {
+    font-weight: 700;
+    color: var(--text)
+}
+
+.nav {
+    display: flex;
+    gap: 16px;
+    margin-left: auto
+}
+
+.nav__link {
+    padding: 8px 12px;
+    border-radius: 10px;
+    color: var(--text-muted)
+}
+
+.nav__link[aria-current="page"], .nav__link:hover {
+    background: var(--muted);
+    color: var(--text)
+}
+
+.nav__link--disabled {
+    opacity: .5;
+    pointer-events: none
+}
+
+.app-main {
+    padding: 24px 0 48px
+}
+
+.app-footer {
+    border-top: 1px solid var(--border);
+    padding: 16px 0;
+    color: var(--text-muted);
+    background: rgba(18, 24, 33, .6)
+}

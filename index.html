@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Progress Tree — личный планер</title>
+    <link rel="stylesheet" href="src/styles/variables.css">
+    <link rel="stylesheet" href="src/styles/base.css">
+    <link rel="stylesheet" href="src/styles/layout.css">
+    <link rel="stylesheet" href="src/styles/components.css">
+</head>
+<body>
+<header class="app-header">
+    <div class="container app-header__row">
+        <a class="logo" href="#/tasks">Progress Tree</a>
+        <nav class="nav">
+            <a class="nav__link" href="#/tasks" data-link>Задачи</a>
+            <a class="nav__link" href="#/board" data-link>Канбан</a>
+            <a class="nav__link" href="#/habits" data-link>Привычки</a>
+            <a class="nav__link nav__link--disabled" aria-disabled="true" title="Скоро">Статистика</a>
+        </nav>
+    </div>
+</header>
+
+<main id="app" class="container app-main" role="main" aria-live="polite"></main>
+
+<footer class="app-footer">
+    <div class="container">
+        <small>v0.2 • HTML/CSS/JS (без сборщика). Данные — LocalStorage.</small>
+    </div>
+</footer>
+
+<script type="module" src="src/js/main.js"></script>
+</body>
+</html>
